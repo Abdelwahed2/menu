@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T08:00:00.000Z",
+  "updatedAt": "2026-12-13T23:07:59.184Z",
   "store": {
     "name": "مطعم الأصيل",
-    "kicker": "منيو إلكتروني · QR",
     "tagline": "أكل بيتي طازة، من إيدينا لإيديك. اختار طلبك وابعته على واتساب في ثواني.",
+    "kicker": "منيو إلكتروني · QR",
     "logo": "assets/logo.svg",
     "cover": "assets/cover.svg",
     "whatsapp": "201275678311",
@@ -54,8 +54,8 @@
         {
           "id": "o_sugar",
           "name": "مستوى السكر",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_none",
@@ -94,8 +94,8 @@
         {
           "id": "o_sugar",
           "name": "مستوى السكر",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_none",
@@ -122,8 +122,8 @@
         {
           "id": "o_milk",
           "name": "الحليب",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_m1",
@@ -157,8 +157,8 @@
         {
           "id": "o_sugar",
           "name": "مستوى السكر",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_none",
@@ -197,8 +197,8 @@
         {
           "id": "o_sugar",
           "name": "مستوى السكر",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_none",
@@ -237,8 +237,8 @@
         {
           "id": "o_size",
           "name": "الحجم",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_s",
@@ -272,8 +272,8 @@
         {
           "id": "o_sugar",
           "name": "مستوى السكر",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_none",
@@ -323,8 +323,8 @@
         {
           "id": "o_size",
           "name": "الحجم",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_s",
@@ -346,8 +346,8 @@
         {
           "id": "o_add",
           "name": "إضافات",
-          "required": false,
           "multi": true,
+          "required": false,
           "choices": [
             {
               "id": "ch_c1",
@@ -386,8 +386,8 @@
         {
           "id": "o_spicy",
           "name": "الحرارة",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_sp1",
@@ -416,8 +416,8 @@
         {
           "id": "o_badd",
           "name": "إضافات",
-          "required": false,
           "multi": true,
+          "required": false,
           "choices": [
             {
               "id": "ch_b1",
@@ -451,8 +451,8 @@
         {
           "id": "o_size",
           "name": "الحجم",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_s",
@@ -474,8 +474,8 @@
         {
           "id": "o_kadd",
           "name": "إضافات",
-          "required": false,
           "multi": true,
+          "required": false,
           "choices": [
             {
               "id": "ch_k1",
@@ -509,8 +509,8 @@
         {
           "id": "o_size",
           "name": "الحجم",
-          "required": true,
           "multi": false,
+          "required": true,
           "choices": [
             {
               "id": "ch_s",
